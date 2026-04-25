@@ -1,0 +1,20 @@
+[
+{
+    "id": 1,
+    "nombre": "Mesa de madera",
+    "precio": 50000,
+    "img": "img/mesa.jpg"
+},
+{
+    "id": 2,
+    "nombre": "Silla artesanal",
+    "precio": 20000,
+    "img": "img/silla.jpg"
+},
+{
+    "id": 3,
+    "nombre": "Placard",
+    "precio": 120000,
+    "img":"img/armario.jpg"
+}
+]

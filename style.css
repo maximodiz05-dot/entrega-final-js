@@ -1,0 +1,159 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+    padding: 20px;
+}
+
+/* TITULOS */
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #222;
+}
+
+h2 {
+    margin-top: 40px;
+    margin-bottom: 10px;
+} 
+
+/* BUSCADOR */
+#buscador {
+    display: block;
+    margin: 0 auto 30px auto;
+    padding: 10px;
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+/* GRID DE PRODUCTOS */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+/* CARD PRODUCTO */
+.card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+    padding-bottom: 15px;
+}
+
+/* CONTENEDOR DE IMAGEN */
+.card-img {
+    width: 100%;
+    height: 180px; 
+    overflow: hidden;
+    object-fit: cover; 
+    border-radius: 10px;
+}
+
+/* IMAGEN */
+.card-img img {
+    width: 100%;
+    height: 100%;
+  object-fit: cover; 
+    display: block;
+}
+
+/* TEXTO */
+.card h3 {
+    margin: 10px 0 5px;
+}
+
+.card p {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* BOTONES */
+button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: #2c7be5;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: #1a5edb;
+}
+
+/* BOTON ELIMINAR */
+.eliminar {
+    background-color: #e55353;
+    margin-left: 10px;
+}
+
+.eliminar:hover {
+    background-color: #c82333;
+}
+
+/* CARRITO */
+#carrito {
+    list-style: none;
+    margin-top: 10px;
+}
+
+#carrito li {
+    background: white;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* TOTAL */
+#total {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* BOTONES PRINCIPALES */
+#vaciar {
+    background-color: #6c757d;
+    margin-bottom: 10px;
+}
+
+#vaciar:hover {
+    background-color: #5a6268;
+}
+
+#finalizar {
+    background-color: #28a745;
+    margin-top: 10px;
+}
+
+#finalizar:hover {
+    background-color: #218838;
+}
+
+/* MENSAJE CARRITO VACIO */
+#carrito p {
+    text-align: center;
+    color: #777;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    #buscador {
+    width: 100%;
+    }
+}
